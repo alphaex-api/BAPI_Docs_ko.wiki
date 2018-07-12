@@ -33,11 +33,11 @@ Huobi는HTTPS 요청사항에 맞춘 서명(Signature)을 요구합니다. 서�
 2.2.	사용자는 아래와 같이 공개 키를 사용하여 새 API 키를 만들 수 있습니다.
 
 
-<img width="881" alt="screen shot 2018-07-05 at 1 06 24 pm" src="https://user-images.githubusercontent.com/9877081/42428395-05e1b5b2-8366-11e8-84cb-2f955e11ce9b.png">
+<img width="881" alt="screen shot 2018-07-05 at 1 06 24 pm" src="https://raw.githubusercontent.com/alphaex-api/API_Docs_cn/master/create_public_key_1.png">
 
 API 키가 성공적으로 생성되면 접근키(AccessKey)와 보안키(SecretKey)가 제공됩니다 (현재와 동일) 보안키(SecretKey)는 한 번만 표시되고 다시 볼 수 없으므로 키를 노트 등에 작성하여 잘 보관하여 주시기 바랍니다.
 
-<img width="559" alt="screen shot 2018-07-05 at 1 51 07 pm" src="https://user-images.githubusercontent.com/9877081/42428426-2998a1aa-8366-11e8-8914-5cad8e292516.png">
+<img width="559" alt="screen shot 2018-07-05 at 1 51 07 pm" src="https://raw.githubusercontent.com/alphaex-api/API_Docs_cn/master/create_public_key_2.png">
 
 ### 3.	서명 및 서명 생성
 
