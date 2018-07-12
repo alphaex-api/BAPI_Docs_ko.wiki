@@ -43,4 +43,4 @@ windows：```ec -in privatekey.pem -pubout -out publickey.pem```
 <img width="710" alt="screen shot 2018-07-10 at 2 43 34 pm" src="https://user-images.githubusercontent.com/9877081/42493432-99189870-844f-11e8-8ea8-a6cd614a6aee.png">
 
 
-더 많은 정보가 필요하시다면 API Authentication를 클릭하세요.
+더 많은 정보가 필요하시다면 [API Authentication](https://github.com/alphaex-api/BAPI_Docs_ko/wiki/API-%EC%9D%B8%EC%A6%9D-%EB%B3%80%EA%B2%BD-%EC%95%8C%EB%A6%BC)를 클릭하세요.
