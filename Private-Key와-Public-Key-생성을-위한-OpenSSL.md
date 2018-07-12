@@ -2,7 +2,7 @@
 ## 1.	OpenSSL 도구
 Mac 유저분들은 ‘Terminal’을 호출함으로서 OpenSSL 커맨드를 실행할 수 있습니다.
 
-공식 OpenSSL 웹사이트는 리눅스용 소스만 제공을 하므로 윈도우 유저분들은 다음 링크를 통해서 다운로드 받으시면 됩니다. Win32OpenSSLv1.1.0h_Light (source: https://slproweb.com/products/Win32OpenSSL.html). 다운로드가 완료되면 인스톨을 완료하시기 바랍니다. OpenSSL 인스톨은 가급적이면 Window의 System폴더 외부에 설치해주시기 바랍니다. OpenSSL을 호출하기 위해서는 윈도우 탐색기(파일 탐색기)에서 인스톨된 폴더에서 우클릭을 하시면 됩니다. 예를 들면 C:\OpenSSL-Win64\bin 로 이동 후 ‘관리자 권한으로 실행’을 하시면 됩니다. 
+공식 OpenSSL 웹사이트는 리눅스용 소스만 제공을 하므로 윈도우 유저분들은 다음 링크를 통해서 다운로드 받으시면 됩니다. [Win32OpenSSLv1.1.0h_Light](https://slproweb.com/download/Win32OpenSSL_Light-1_1_0h.exe) (source: https://slproweb.com/products/Win32OpenSSL.html). 다운로드가 완료되면 인스톨을 완료하시기 바랍니다. OpenSSL 인스톨은 가급적이면 Window의 System폴더 외부에 설치해주시기 바랍니다. OpenSSL을 호출하기 위해서는 윈도우 탐색기(파일 탐색기)에서 인스톨된 폴더에서 우클릭을 하시면 됩니다. 예를 들면 C:\OpenSSL-Win64\bin 로 이동 후 ‘관리자 권한으로 실행’을 하시면 됩니다. 
 
 <img width="483" alt="openssl-02" src="https://user-images.githubusercontent.com/9877081/42375133-28489afa-814d-11e8-87f8-4a5bbc268cc4.png">
  
