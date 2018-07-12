@@ -26,7 +26,7 @@ Huobi는HTTPS 요청사항에 맞춘 서명(Signature)을 요구합니다. 서�
 
 ### 1.	개인 키 및 공개 키 만들기
 
-개인 키 및 공개 키를 만들려면 OpenSSL을 참조 하십시오. 자세한 내용을 확인할 수 있습니다.
+개인 키 및 공개 키를 만들려면 [OpenSSL](https://github.com/alphaex-api/BAPI_Docs_ko/wiki/Private-Key%EC%99%80-Public-Key-%EC%83%9D%EC%84%B1%EC%9D%84-%EC%9C%84%ED%95%9C-OpenSSL)을 참조 하십시오. 자세한 내용을 확인할 수 있습니다.
 
 ### 2.	기존 API 키 연결 또는 공개 키로 새 API 키 만들기
 2.1.	API 관리 섹션에서 사용자는 기존 API 키를 '편집'하여 기존 API 키와 공개 키를 연결할 수 있습니다. 병행 사용 기간동안 공개 키가 링크되어 있지 않으면 기존 API 키는 더이상 유효하지 않습니다.
