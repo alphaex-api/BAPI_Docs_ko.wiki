@@ -7,6 +7,7 @@
 
 # REST Market&Trade API
 * [REST API 소개](https://github.com/huanghui9101/API_BITEX_COIN/wiki/REST-API-%EC%86%8C%EA%B0%9C)
+* [API 인증 변경 알림](https://github.com/alphaex-api/BAPI_Docs_ko/wiki/API-%EC%9D%B8%EC%A6%9D-%EB%B3%80%EA%B2%BD-%EC%95%8C%EB%A6%BC)
 * [보안 인증](https://github.com/huanghui9101/API_BITEX_COIN/wiki/%EB%B3%B4%EC%95%88-%EC%9D%B8%EC%A6%9D)
 * [요청 설명](https://github.com/huanghui9101/API_BITEX_COIN/wiki/%EC%9A%94%EC%B2%AD-%EC%84%A4%EB%AA%85)
 * [API Reference](https://github.com/huanghui9101/API_BITEX_COIN/wiki/REST-API-Reference)
