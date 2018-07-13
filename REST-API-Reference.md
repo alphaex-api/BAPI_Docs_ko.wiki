@@ -640,6 +640,39 @@ POST /v1/hadax/order/orders/place HADAX홈페이지에서 주문
 | ----- | ----- | ------ | ----- | ----- |
 | data   | true  | String   | 주문서 ID |      |
 
+응답 요구 예시 : 
+
+```
+/* POST /v1/order/orders/place {
+   "account-id": "100009",
+   "amount": "10.1",
+   "price": "100.1",
+   "source": "api",
+   "symbol": "ethusdt",
+   "type": "buy-limit"
+ } */
+{
+  "status": "ok",
+  "data": "59378"
+}
+```
+
+
+####  POST /v1/order/orders/{order-id}/submitcancel  주문서 1건 취소 요청 신청
+
+요구 Parameter: 
+
+| Parameter 명칭     | 필수여부 | 데이터 유형     | 설명           | 기본값  | 값의 범위 |
+| -------- | ---- | ------ | ------------ | ---- | ---- |
+| order-id | true | string | 주문서 ID，path 기입 |      |      |
+
+응답데이터: 
+
+| Parameter 명칭 | 필수여부 | 데이터 유형   | 설명    | 값의 범위 |
+| ---- | ---- | ------ | ----- | ---- |
+| data | true | string | 주문서 ID |      |
+
+
 응답 요구 예시:
 
     /* POST /v1/order/orders/{order-id}/submitcancel */
