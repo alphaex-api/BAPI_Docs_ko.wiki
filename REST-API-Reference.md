@@ -1313,3 +1313,24 @@ GET /v1/query/deposit-withdraw 가상 화폐 입출금 기록 조회
          ...
         ]
     }
+
+#### GET /v1/symbol/volume 获取24小时交易量数据
+
+响应数据: 
+
+| 参数名称   | 是否必须 | 数据类型   | 描述   | 取值范围   |
+| ------ | ---- | ------ | ----------- | ------ |
+| status | true | string | 请求处理结果    | "ok" , "error" |
+| data   | true | string | 响应24小时交易数据  |    |
+
+data 说明: 
+
+```
+  "data": [
+{
+    "symbol": 币种名称,
+    "volume": 成交量
+  }
+   //more data here
+]
+```
