@@ -1313,25 +1313,23 @@ GET /v1/query/deposit-withdraw 가상 화폐 입출금 기록 조회
          ...
         ]
     }
-
 ```
+#### GET /v1/symbol/volume 获取24小时交易量数据
 
-#### GET /v1/symbol/volume 거래량(24H) 데티터 획득.
+响应数据: 
 
-응답데이터: 
-
-| parameter 명칭   | 필수 여부 | 데이터 유형   | 설명   | 값의 범위   |
+| 参数名称   | 是否必须 | 数据类型   | 描述   | 取值范围   |
 | ------ | ---- | ------ | ----------- | ------ |
-| status | true | string | 처리 결과 요구    | "ok" , "error" |
-| data   | true | string | 응답 거래 데이터(24H)  |    |
+| status | true | string | 请求处理结果    | "ok" , "error" |
+| data   | true | string | 响应24小时交易数据  |    |
 
-data 설명: 
+data 说明: 
 
 ```
   "data": [
 {
-    "symbol": 코인명,
-    "volume": 체결량
+    "symbol": 币种名称,
+    "volume": 成交量
   }
    //more data here
 ]
