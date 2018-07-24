@@ -1313,3 +1313,26 @@ GET /v1/query/deposit-withdraw 가상 화폐 입출금 기록 조회
          ...
         ]
     }
+
+```
+
+#### GET /v1/symbol/volume 거래량(24H) 데티터 획득.
+
+응답데이터: 
+
+| parameter 명칭   | 필수 여부 | 데이터 유형   | 설명   | 값의 범위   |
+| ------ | ---- | ------ | ----------- | ------ |
+| status | true | string | 처리 결과 요구    | "ok" , "error" |
+| data   | true | string | 응답 거래 데이터(24H)  |    |
+
+data 설명: 
+
+```
+  "data": [
+{
+    "symbol": 코인명,
+    "volume": 체결량
+  }
+   //more data here
+]
+``````
