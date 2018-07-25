@@ -6,7 +6,7 @@
 
 ## 시세 API
 
-**GET /market/history/kline 은 k라인 데이터 획득.**
+**GET https://api.huobipro.com/market/history/kline 은 k라인 데이터 획득.**
 
 요구 parameter:
 
@@ -42,7 +42,7 @@ data 설명:
 
 응답 요구 예시:
 
-    /* GET /market/history/kline?period=1day&size=200&symbol=btcusdt */
+    /* GET https://api.huobipro.com/market/history/kline?period=1day&size=200&symbol=btcusdt */
 
     {
       "status": "ok",
@@ -63,7 +63,7 @@ data 설명:
     }
 
 
-    /* GET /market/history/kline?period=not-exist&size=200&symbol=ethusdt */
+    /* GET https://api.huobipro.com/market/history/kline?period=not-exist&size=200&symbol=ethusdt */
 
     {
 
@@ -74,7 +74,7 @@ data 설명:
 
     }
 
-    /* GET /market/history/kline?period=1day&size=not-exist&symbol=ethusdt */
+    /* GET https://api.huobipro.com/market/history/kline?period=1day&size=not-exist&symbol=ethusdt */
 
     {
       "ts": 1490758221221,
@@ -83,7 +83,7 @@ data 설명:
       "err-msg": "invalid size, valid range: [1,2000]"
     }
 
-    /* GET /market/history/kline?period=1day&size=200&symbol=not-exist */
+    /* GET https://api.huobipro.com/market/history/kline?period=1day&size=200&symbol=not-exist */
 
     {
       "ts": 1490758171271,
@@ -92,7 +92,7 @@ data 설명:
       "err-msg": "invalid symbol"
     }
 
-**GET /market/detail/merged취합 시세 획득. (Ticker)**
+**GET https://api.huobipro.com/market/detail/merged취합 시세 획득. (Ticker)**
 
 요구 parameter:
 
@@ -126,7 +126,7 @@ tick 설명:
 
 응답 요구 예시:
 
-    /* GET /market/detail/merged?symbol=ethusdt */
+    /* GET https://api.huobipro.com/market/detail/merged?symbol=ethusdt */
 
     {
         "status":"ok",
@@ -147,7 +147,7 @@ tick 설명:
         }
     }
 
-    /* GET /market/detail/merged?symbol=not-exist */
+    /* GET https://api.huobipro.com/market/detail/merged?symbol=not-exist */
 
     {
         "ts": 1490758171271,
@@ -156,7 +156,7 @@ tick 설명:
         "err-msg": "invalid symbol"
     }
 
-**GET /market/depth가 Market Depth 데이터 획득.**
+**GET https://api.huobipro.com/market/depth가 Market Depth 데이터 획득.**
 
 요구 parameter:
 
@@ -184,7 +184,7 @@ tick 설명:
 
 응답 요구 예시:
 
-    /* GET /market/depth?symbol=ethusdt&type=step1 */
+    /* GET https://api.huobipro.com/market/depth?symbol=ethusdt&type=step1 */
 
     {
       "status": "ok",
@@ -240,7 +240,7 @@ tick 설명:
       }
     }
 
-    /* GET /market/depth?symbol=ethusdt&type=not-exist */
+    /* GET https://api.huobipro.com/market/depth?symbol=ethusdt&type=not-exist */
 
     {
       "ts": 1490759358099,
@@ -249,7 +249,7 @@ tick 설명:
       "err-msg": "invalid type"
     }
 
-**GET /market/trade가 Trade Detail 데이터 획득.**
+**GET https://api.huobipro.com/market/trade가 Trade Detail 데이터 획득.**
 
 요구 parameter:
 
@@ -283,7 +283,7 @@ tick 설명：
 
 응답 요구 예시:
 
-    /* GET /market/trade?symbol=ethusdt */
+    /* GET https://api.huobipro.com/market/trade?symbol=ethusdt */
 
     {
       "status": "ok",
@@ -304,7 +304,7 @@ tick 설명：
       }
     }
 
-    /* GET /market/trade?symbol=not-exist */
+    /* GET https://api.huobipro.com/market/trade?symbol=not-exist */
 
     {
       "ts": 1490759506429,
@@ -313,7 +313,7 @@ tick 설명：
       "err-msg": "invalid symbol"
     }
 
-**GET /market/history/trade가 최근 거래 기록 대량 획득**
+**GET https://api.huobipro.com/market/history/trade가 최근 거래 기록 대량 획득**
 
 요구 parameter:
 
@@ -350,7 +350,7 @@ data 설명：
 
 응답 요구 예시:
 
-    /* GET /market/history/trade?symbol=ethusdt */
+    /* GET https://api.huobipro.com/market/history/trade?symbol=ethusdt */
 
     {
     "status": "ok",
@@ -373,7 +373,7 @@ data 설명：
     ]
     }
 
-**GET /market/detail가 Market Detail 24시간 거래 완료 량 데이터 획득.**
+**GET https://api.huobipro.com/market/detail가 Market Detail 24시간 거래 완료 량 데이터 획득.**
 
 요구 parameter:
 
@@ -406,7 +406,7 @@ tick 설명:
 
 응답 요구 예시
 
-    /* GET /market/detail?symbol=ethusdt */
+    /* GET https://api.huobipro.com/market/detail?symbol=ethusdt */
 
     {
           "status": "ok",
@@ -425,7 +425,7 @@ tick 설명:
           }
     }
     
-    /* GET /market/detail?symbol=not-exists */
+    /* GET https://api.huobipro.com/market/detail?symbol=not-exists */
 
     {
       "ts": 1490759594752,
@@ -436,9 +436,9 @@ tick 설명:
 
 **# 공공 API**
 
-**GET /v1/common/symbols Pro 홈페이지에서 지원하는 모든 페어거래 및 최소 단위 조회**
+**GET https://api.huobipro.com/v1/common/symbols Pro 홈페이지에서 지원하는 모든 페어거래 및 최소 단위 조회**
 
-**GET /v1/hadax/common/symbols HADAX홈페이지에서 지원하는 모든 심볼(페어거래) 및 최소 단위 조회**
+**GET https://api.huobipro.com/v1/hadax/common/symbols HADAX홈페이지에서 지원하는 모든 심볼(페어거래) 및 최소 단위 조회**
 
 요구 parameter: (무)
 
@@ -454,7 +454,7 @@ tick 설명:
 
 응답 요구 예시:
 
-/* GET /v1/common/symbols */
+/* GET https://api.huobipro.com/v1/common/symbols */
 
     {
           "status": "ok",
@@ -472,9 +472,9 @@ tick 설명:
           ]
     }
 
-GET /v1/common/currencys Pro홈페이지에서 지원하는 모든 코인 조회
+GET https://api.huobipro.com/v1/common/currencys Pro홈페이지에서 지원하는 모든 코인 조회
 
-GET /v1/hadax/common/currencys HADAX 홈페이지에서 지원하는 모든 코인 조회
+GET https://api.huobipro.com/v1/hadax/common/currencys HADAX 홈페이지에서 지원하는 모든 코인 조회
 
 요구 parameter:
 
@@ -485,7 +485,7 @@ currency list
 
 응답 요구 예시:
 
-    /* GET /v1/common/currencys */
+    /* GET https://api.huobipro.com/v1/common/currencys */
     
     {
       "status": "ok",
@@ -496,7 +496,7 @@ currency list
       ]
     }
 
-GET /v1/common/timestamp 시스템 현재 시간 조회
+GET https://api.huobipro.com/v1/common/timestamp 시스템 현재 시간 조회
 
 요구 parameter:
 
@@ -505,7 +505,7 @@ GET /v1/common/timestamp 시스템 현재 시간 조회
 시스템 시간
 응답 요구 예시
 
-/* GET /v1/common/timestamp */
+/* GET https://api.huobipro.com/v1/common/timestamp */
 
     {
       "status": "ok",
@@ -514,7 +514,7 @@ GET /v1/common/timestamp 시스템 현재 시간 조회
 
 # 사용자 자산API
 
-GET /v1/account/accounts 현재 사용자의 모든 계정 조회 (즉, account-id)，Pro홈페이지와 HADAX account-id 통용
+GET https://api.huobipro.com/v1/account/accounts 현재 사용자의 모든 계정 조회 (즉, account-id)，Pro홈페이지와 HADAX account-id 통용
 
 요구 parameter:
 무
@@ -528,7 +528,7 @@ GET /v1/account/accounts 현재 사용자의 모든 계정 조회 (즉, account-
 
 응답 요구 예시:
 
-    /* GET /v1/account/accounts */
+    /* GET https://api.huobipro.com/v1/account/accounts */
 
     {
       "status": "ok",
@@ -542,9 +542,9 @@ GET /v1/account/accounts 현재 사용자의 모든 계정 조회 (즉, account-
       ]
     }
 
-GET /v1/account/accounts/{account-id}/balance Pro홈페이지 지정 계정의 잔액 조회
+GET https://api.huobipro.com/v1/account/accounts/{account-id}/balance Pro홈페이지 지정 계정의 잔액 조회
 
-GET /v1/hadax/account/accounts/{account-id}/balance HADAX홈페이지 지정 계정의 잔액 조회
+GET https://api.huobipro.com/v1/hadax/account/accounts/{account-id}/balance HADAX홈페이지 지정 계정의 잔액 조회
 
 요구 parameter
 
@@ -573,7 +573,7 @@ list필드 설명
 
 응답 요구 예시:
 
-    /* GET /v1/account/accounts/{account-id}/balance */
+    /* GET https://api.huobipro.com/v1/account/accounts/{account-id}/balance */
 
     {
       "status": "ok",
@@ -619,9 +619,9 @@ list필드 설명
 
 # 거래API
 
-POST /v1/order/orders/place Pro홈페이지에서 주문
+POST https://api.huobipro.com/v1/order/orders/place Pro홈페이지에서 주문
 
-POST /v1/hadax/order/orders/place HADAX홈페이지에서 주문
+POST https://api.huobipro.com/v1/hadax/order/orders/place HADAX홈페이지에서 주문
 
 요구 parameter
 
@@ -643,7 +643,7 @@ POST /v1/hadax/order/orders/place HADAX홈페이지에서 주문
 응답 요구 예시 : 
 
 ```
-/* POST /v1/order/orders/place {
+/* POST https://api.huobipro.com/v1/order/orders/place {
    "account-id": "100009",
    "amount": "10.1",
    "price": "100.1",
@@ -658,7 +658,7 @@ POST /v1/hadax/order/orders/place HADAX홈페이지에서 주문
 ```
 
 
-####  POST /v1/order/orders/{order-id}/submitcancel  주문서 1건 취소 요청 신청
+####  POST https://api.huobipro.com/v1/order/orders/{order-id}/submitcancel  주문서 1건 취소 요청 신청
 
 요구 Parameter: 
 
@@ -675,14 +675,14 @@ POST /v1/hadax/order/orders/place HADAX홈페이지에서 주문
 
 응답 요구 예시:
 
-    /* POST /v1/order/orders/{order-id}/submitcancel */
+    /* POST https://api.huobipro.com/v1/order/orders/{order-id}/submitcancel */
     {
     "status": "ok",//주의,OK를 반환하면 취소 요청이 성공적 임을 나타냄.
     주문서의 취소 성공 여부는 주문서 조회 인터페이스를 호출하여 주문 상태를 확인.
       "data": "59378"
     }
 
-POST /v1/order/orders/batchcancel 주문서 대량 취소
+POST https://api.huobipro.com/v1/order/orders/batchcancel 주문서 대량 취소
 
 요구 parameter:
 
@@ -698,7 +698,7 @@ POST /v1/order/orders/batchcancel 주문서 대량 취소
 
 응답 요구 예시:
 
-     /* POST /v1/order/orders/batchcancel */
+     /* POST https://api.huobipro.com/v1/order/orders/batchcancel */
 
     {
       "order-ids": [
@@ -725,7 +725,7 @@ POST /v1/order/orders/batchcancel 주문서 대량 취소
       }
     }
 
-GET /v1/order/orders/{order-id} 어떤 주문서의 상세 정보 조회
+GET https://api.huobipro.com/v1/order/orders/{order-id} 어떤 주문서의 상세 정보 조회
 
 요구 parameter:
 
@@ -754,7 +754,7 @@ GET /v1/order/orders/{order-id} 어떤 주문서의 상세 정보 조회
 
 응답 요구 예시:
 
-    /* GET /v1/order/orders/{order-id} */
+    /* GET https://api.huobipro.com/v1/order/orders/{order-id} */
 
     {
       "status": "ok",
@@ -779,7 +779,7 @@ GET /v1/order/orders/{order-id} 어떤 주문서의 상세 정보 조회
       }
     }
 
-GET /v1/order/orders/{order-id}/matchresults 어떤 주문서의 거래 완료 세부 내역 조회
+GET https://api.huobipro.com/v1/order/orders/{order-id}/matchresults 어떤 주문서의 거래 완료 세부 내역 조회
 
 요구 parameter:
 
@@ -804,7 +804,7 @@ GET /v1/order/orders/{order-id}/matchresults 어떤 주문서의 거래 완료 �
 
 응답 요구 예시:
 
-    /* GET /v1/order/orders/{order-id}/matchresults */
+    /* GET https://api.huobipro.com/v1/order/orders/{order-id}/matchresults */
 
     {
       "status": "ok",
@@ -824,7 +824,7 @@ GET /v1/order/orders/{order-id}/matchresults 어떤 주문서의 거래 완료 �
       ]
     }
 
-GET /v1/order/orders 현재 위탁, 위탁 내역 조회
+GET https://api.huobipro.com/v1/order/orders 현재 위탁, 위탁 내역 조회
 
 요구 parameter:
 
@@ -860,7 +860,7 @@ GET /v1/order/orders 현재 위탁, 위탁 내역 조회
 
 응답 요구 예시:
 
-    /* GET /v1/order/orders */
+    /* GET https://api.huobipro.com/v1/order/orders */
     {
       "status": "ok",
       "data": [
@@ -886,7 +886,7 @@ GET /v1/order/orders 현재 위탁, 위탁 내역 조회
       ]
     }
 
-GET /v1/order/matchresults 현재 거래 완료, 거래 완료 내역 조회
+GET https://api.huobipro.com/v1/order/matchresults 현재 거래 완료, 거래 완료 내역 조회
 
 요구 parameter:
 
@@ -917,7 +917,7 @@ GET /v1/order/matchresults 현재 거래 완료, 거래 완료 내역 조회
 
 응답 요구 예시:
 
-    /* GET /v1/orders/matchresults */
+    /* GET https://api.huobipro.com/v1/orders/matchresults */
 
     {
       "status": "ok",
@@ -939,9 +939,9 @@ GET /v1/order/matchresults 현재 거래 완료, 거래 완료 내역 조회
 차대 거래API （중요：만약 차대 자산으로 거래를 했다면, 주문 인터페이스 /v1/order/orders/place에서 요구 parametersource 에 'margin-api' 기입）
 현재는 USDT와 BTC만 페어거래를 지원
 
-POST /v1/dw/transfer-in/margin 현물 계정을 차대 계정으로 받기
+POST https://api.huobipro.com/v1/dw/transfer-in/margin 현물 계정을 차대 계정으로 받기
 
-POST /v1/dw/transfer-out/margin 차대 계정을 현물 계정으로 보내기
+POST https://api.huobipro.com/v1/dw/transfer-out/margin 차대 계정을 현물 계정으로 보내기
 
 요구 parameter
 
@@ -959,7 +959,7 @@ POST /v1/dw/transfer-out/margin 차대 계정을 현물 계정으로 보내기
 
 응답 요구 예시:
 
-    /* POST /v1/dw/transfer-in/margin 
+    /* POST https://api.huobipro.com/v1/dw/transfer-in/margin 
 
     {
       "symbol": "ethusdt",
@@ -971,7 +971,7 @@ POST /v1/dw/transfer-out/margin 차대 계정을 현물 계정으로 보내기
       "data": 1000
     }
 
-POST /v1/margin/orders 대차 신청
+POST https://api.huobipro.com/v1/margin/orders 대차 신청
 
 요구 parameter
 
@@ -983,7 +983,7 @@ POST /v1/margin/orders 대차 신청
 
 응답 요구 예시:
 
-    /* POST /v1/margin/orders 
+    /* POST https://api.huobipro.com/v1/margin/orders 
     {
        "amount": "10.1",
        "symbol": "ethusdt",
@@ -995,7 +995,7 @@ POST /v1/margin/orders 대차 신청
       "data": 59378
     }
 
-POST /v1/margin/orders/{order-id}/repay 대차 반환
+POST https://api.huobipro.com/v1/margin/orders/{order-id}/repay 대차 반환
 
 요구 parameter
 
@@ -1012,7 +1012,7 @@ POST /v1/margin/orders/{order-id}/repay 대차 반환
 
 응답 요구 예시:
 
-    /* POST /v1/margin/orders/59378/repay{"amount": "10.1"} */
+    /* POST https://api.huobipro.com/v1/margin/orders/59378/repay {"amount": "10.1"} */
     
 
     {
@@ -1020,7 +1020,7 @@ POST /v1/margin/orders/{order-id}/repay 대차 반환
       "data": 59378
     }
 
-GET /v1/margin/loan-orders 차대 주문서
+GET https://api.huobipro.com/v1/margin/loan-orders 차대 주문서
 
 요구 parameter
 
@@ -1054,7 +1054,7 @@ GET /v1/margin/loan-orders 차대 주문서
 
 응답 요구 예시:
 
-    /* GET /v1/margin/loan-orders?symbol=btcusdt */
+    /* GET https://api.huobipro.com/v1/margin/loan-orders?symbol=btcusdt */
 
     {
       "status": "ok",
@@ -1077,7 +1077,7 @@ GET /v1/margin/loan-orders 차대 주문서
       ]
     }
 
-GET /v1/margin/accounts/balance 대차 계정 상세 정보
+GET https://api.huobipro.com/v1/margin/accounts/balance 대차 계정 상세 정보
 
 요구 parameter
 
@@ -1098,7 +1098,7 @@ GET /v1/margin/accounts/balance 대차 계정 상세 정보
 
 응답 요구 예시:
 
-    /* GET /v1/margin/accounts/balance?symbol=btcusdt*/ 
+    /* GET https://api.huobipro.com/v1/margin/accounts/balance?symbol=btcusdt  */ 
     {
         "status": "ok",
         "data": [
@@ -1179,7 +1179,7 @@ GET /v1/margin/accounts/balance 대차 계정 상세 정보
 
 [Pro 홈페이지의 출금 주소 리스트 중의 출금 주소]로만 출금 지원.
 
-POST /v1/dw/withdraw/api/create 가상 화폐 출금 신청
+POST https://api.huobipro.com/v1/dw/withdraw/api/create 가상 화폐 출금 신청
 
 요구 parameter:
 
@@ -1199,7 +1199,7 @@ POST /v1/dw/withdraw/api/create 가상 화폐 출금 신청
 
 응답 요구 예시:
 
-    /* POST /v1/dw/withdraw/api/create*/
+    /* POST https://api.huobipro.com/v1/dw/withdraw/api/create*/
 
     {
       "address": "0xde709f2102306220921060314715629080e2fb77",
@@ -1213,7 +1213,7 @@ POST /v1/dw/withdraw/api/create 가상 화폐 출금 신청
       "data": 700
     }
 
-POST /v1/dw/withdraw-virtual/{withdraw-id}/cancel 가상 화폐 출금 취소 신청
+POST https://api.huobipro.com/v1/dw/withdraw-virtual/{withdraw-id}/cancel 가상 화폐 출금 취소 신청
 
 요구 parameter:
 
@@ -1229,14 +1229,14 @@ POST /v1/dw/withdraw-virtual/{withdraw-id}/cancel 가상 화폐 출금 취소 �
 
 응답 요구 예시:
 
-    /* POST /v1/dw/withdraw-virtual/{withdraw-id}/cancel */
+    /* POST https://api.huobipro.com/v1/dw/withdraw-virtual/{withdraw-id}/cancel */
 
     {
       "status": "ok",
       "data": 700
     }
 
-GET /v1/query/deposit-withdraw 가상 화폐 입출금 기록 조회
+GET https://api.huobipro.com/v1/query/deposit-withdraw 가상 화폐 입출금 기록 조회
 
 요구 parameter:
 
@@ -1291,7 +1291,7 @@ GET /v1/query/deposit-withdraw 가상 화폐 입출금 기록 조회
 
 요구 응답 예시:
 
-    /* GET /v1/query/deposit-withdraw?currency=xrp&type=deposit&from=5&size=12 */
+    /* GET https://api.huobipro.com/v1/query/deposit-withdraw?currency=xrp&type=deposit&from=5&size=12 */
 
     {
         
@@ -1314,7 +1314,7 @@ GET /v1/query/deposit-withdraw 가상 화폐 입출금 기록 조회
         ]
     }
 
-#### GET /v1/symbol/volume 거래량(24H) 데티터 획득.
+#### GET https://api.huobi.co.kr/v1/symbol/volume 거래량(24H) 데티터 획득.
 
 응답데이터: 
 
