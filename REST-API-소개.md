@@ -1,13 +1,14 @@
+
 # REST API 소개
 Huobi는 사용자를 위해 완전히 새로운 API를 제공하며, Huobi Global(Huobi Pro)와 HADAX의 거래 시스템을 더 빨리 습득하고 프로세스화 된 거래를 실현하도록 도움을 제공합니다.
 
 
-접속 주소 | 활용 웹사이트 | 활용 기능 | 활용 거래 페어
--------------------------------------|---------------------------|--------|-------------  
-[https://api.huobi.pro/market]       | Huobi Global(Huobi Pro)   |  시세  | Huobi Global (Huobi Pro)에서 거래되고 있는 모든 거래 페어 
-[https://api.huobi.pro/v1]           | Huobi Global(Huobi Pro)   |  거래  | 위와 동일
-[https://api.hadax.com/market]       | HADAX hadax.com           |  시세  | HADAX에서 거래되고 있는 모든 거래 페어
-[https://api.hadax.com/v1]           | HADAX hadax.com           |  거래  | 위와 동일
+접속 주소                                                          | 활용 웹사이트             | 활용 기능 | 활용 거래 페어
+-------------------------------------------------------------------|---------------------------|-----------|-------------  
+[https://api.huobi.pro/market](https://api.huobi.pro/market)       | Huobi Global(Huobi Pro)   |  시세     | Huobi Global (Huobi Pro)에서 거래되고 있는 모든 거래 페어 
+[https://api.huobi.pro/v1](https://api.huobi.pro/v1)               | Huobi Global(Huobi Pro)   |  거래     | 위와 동일
+[https://api.hadax.com/market](https://api.hadax.com/market)       | HADAX hadax.com           |  시세     | HADAX에서 거래되고 있는 모든 거래 페어
+[https://api.hadax.com/v1](https://api.hadax.com/v1)               | HADAX hadax.com           |  거래     | 위와 동일
 
 API를 통해 다음과 같은 기능을 활용할 수 있습니다.
 
