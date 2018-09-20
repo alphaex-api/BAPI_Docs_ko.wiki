@@ -1,4 +1,4 @@
-# WebSocket 오류코드
+# WebSocket API 오류코드
 
 정보에 오류가 있을 경우 회신 되는 형식
 <pre><code>
