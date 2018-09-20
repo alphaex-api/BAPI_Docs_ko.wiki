@@ -1,4 +1,4 @@
-# WebSocket 요청 및 구독 설명
+# WebSocket API 요청 및 구독 설명
 
 ### 1. 접속 주소
 
