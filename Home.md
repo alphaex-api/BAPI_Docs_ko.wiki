@@ -57,13 +57,13 @@ REST시세, 거래API
 |메소드  |<center>인터페이스</center>                         | <center>설명</center>             |
 |--------|----------------------------------------------------|-----------------------------------|
 | POST   | [/v1/order/orders/place](https://github.com/alphaex-api/BAPI_Docs_ko/wiki/REST-API-Reference#v1_order_orders_place)                           | 생성 및 주문 실행                 |
-| POST   | [/v1/order/orders/{order-id}/submitcancel]         | 단일 주문 철회                    |
-| POST   | [/v1/order/orders/batchcancel]                     | 대량 주문 철회                    |
-| POST   | [/v1/order/orders/batchCancelOpenOrders]           | 현재 위탁 주문 철회               |
-| GET    | [/v1/order/orders/{order-id}]                      | 단일 주문 상세정보 조회           |
-| GET    | [/v1/order/orders]                                 | 현재 위탁, 위탁 내역 조회         |
-| GET    | [/v1/order/openOrders]                             | 현재 위탁 주문 조회               |
-| GET    | [/v1/order/matchresults]                           | 체결 조회                         |
+| POST   | [/v1/order/orders/{order-id}/submitcancel](https://github.com/alphaex-api/BAPI_Docs_ko/wiki/REST-API-Reference#v1_order_orders_orderid_submitcancel)         | 단일 주문 철회                    |
+| POST   | [/v1/order/orders/batchcancel](https://github.com/alphaex-api/BAPI_Docs_ko/wiki/REST-API-Reference#v1_order_orders_batchcancel)                     | 대량 주문 철회                    |
+| POST   | [/v1/order/orders/batchCancelOpenOrders](https://github.com/alphaex-api/BAPI_Docs_ko/wiki/REST-API-Reference#v1_order_orders_batchCancelOpenOrders)           | 현재 위탁 주문 철회               |
+| GET    | [/v1/order/orders/{order-id}](https://github.com/alphaex-api/BAPI_Docs_ko/wiki/REST-API-Reference#v1_order_orders_orderid)                      | 단일 주문 상세정보 조회           |
+| GET    | [/v1/order/orders](https://github.com/alphaex-api/BAPI_Docs_ko/wiki/REST-API-Reference#v1_order_orders)                                 | 현재 위탁, 위탁 내역 조회         |
+| GET    | [/v1/order/openOrders](https://github.com/alphaex-api/BAPI_Docs_ko/wiki/REST-API-Reference#v1_order_openOrders)                             | 현재 위탁 주문 조회               |
+| GET    | [/v1/order/matchresults](https://github.com/alphaex-api/BAPI_Docs_ko/wiki/REST-API-Reference#v1_order_matchresults)                           | 체결 조회                         |
 | GET    | [/v1/order/orders/{order-id}/matchresults]         | 어떤 주문의 체결 상세 내역 조회   |
 | GET    | [/v1/account/accounts]                             | 현재 사용자의 모든 계정 조회      |
 | GET    | [/v1/account/accounts/{account-id}/balance]        | 지정 계정의 잔액 조회             |
