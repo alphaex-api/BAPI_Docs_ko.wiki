@@ -56,7 +56,7 @@ REST시세, 거래API
 
 |메소드  |<center>인터페이스</center>                         | <center>설명</center>             |
 |--------|----------------------------------------------------|-----------------------------------|
-| POST   | [/v1/order/orders/place]                           | 생성 및 주문 실행                 |
+| POST   | [/v1/order/orders/place](https://github.com/alphaex-api/BAPI_Docs_ko/wiki/REST-API-Reference#v1_order_orders_place)                           | 생성 및 주문 실행                 |
 | POST   | [/v1/order/orders/{order-id}/submitcancel]         | 단일 주문 철회                    |
 | POST   | [/v1/order/orders/batchcancel]                     | 대량 주문 철회                    |
 | POST   | [/v1/order/orders/batchCancelOpenOrders]           | 현재 위탁 주문 철회               |
