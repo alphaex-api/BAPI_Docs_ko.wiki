@@ -1,4 +1,4 @@
-# REST API 보안 인증
+# REST API 서명인증
 
 현재 API Key 신청 및 수정은 ‘계정-API관리’ 페이지에서 작업이 가능합니다. 그 중 ①Access Key는 API 접속을 위한 Secret Key이며, ②Secret Key는 사용자가 서명할 때 요구되는 Secret Key입니다(신청할 때만 볼 수 있습니다). Huobi Global(Huobi Pro)와 HADAX의 API Key는 같은 Key로 사용 가능합니다.
 
