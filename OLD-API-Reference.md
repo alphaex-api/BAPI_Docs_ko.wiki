@@ -1,4 +1,4 @@
-# API Reference
+# OLD API Reference
 ## K 라인 데이터 구독 market.$symbol.K 라인.$period
 
 WebSocket API와 성공적으로 연결한 후， Server로 아래 형식의
