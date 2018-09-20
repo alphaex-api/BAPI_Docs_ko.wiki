@@ -6,7 +6,7 @@
 자주 묻는 질문은 [https://github.com/huobiapi/API-FAQ/wiki FAQ]를 참고해 주시기 바랍니다.
 
 우수한 maker 전략으로 거래량이 많은 사용자분들을 장기적인 market maker 프로젝트에 참여하는 것을 환영합니다. 
-고객님의 후오비 계정에 30BTC 이상으로 환산되는 자산을 보유하고 계실 경우 아래 정보를 [mailto:MM_service@huobi.com MM_service@huobi.com]으로 보내주시기 바랍니다.
+고객님의 후오비 계정에 30BTC 이상으로 환산되는 자산을 보유하고 계실 경우 아래 정보를 [MM_service@huobi.com](mailto:MM_service@huobi.com)으로 보내주시기 바랍니다.
 (market maker 프로젝트는 수수료 쿠폰 할인, VIP, 거래량 관련 이벤트 및 어떠한 형식의 페이백 이벤트가 지원되지 않습니다).
 
 * Uid(페이백 또는 레퍼럴과 관련되어 있지 않은 uid)
