@@ -1,4 +1,4 @@
-# 요청 및 구독 설명
+# OLD 요청 및 구독 설명
 ### 1. 접속 주소
 * Huobi Pro 및 Huobi Korea 시세 요청 주소: wss://api.huobipro.com/ws
 * HADAX 시세요청주소: wss://api.hadax.com/ws
