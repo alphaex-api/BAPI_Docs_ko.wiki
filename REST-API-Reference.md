@@ -21,10 +21,10 @@ Symbol 규칙: 기축 코인+가격 표시 코인. 예를 들어 BTC/USDT의 경
 계정 정보              | [GET /v1/account/accounts](#v1_account_accounts)                                                | GET   | Y              | Y                       | 사용자의 모든 계정 상태 조회
 계정 정보              | [GET /v1/account/accounts/{account-id}/balance](#v1_account_accounts_accountid_balance)         | GET   | Y              | Y                       | 지정 계정의 잔액 조회
 거래                   | [POST /v1/order/orders/place](#v1_order_orders_place)                                           | POST  | Y              | Y                       | 주문           
-거래                   | [POST /v1/order/orders/{order-id}/submitcancel](#v1_order_orders_order-id_submitcancel)         | POST  | Y              | Y                       | 각 Order-id로 주문 1개 철회
+거래                   | [POST /v1/order/orders/{order-id}/submitcancel](#v1_order_orders_orderid_submitcancel)         | POST  | Y              | Y                       | 각 Order-id로 주문 1개 철회
 거래                   | [POST /v1/order/orders/batchcancel](#v1_order_orders_batchcancel)                               | POST  | Y              | Y                       | 각order-id로 대량 주문 철회(up to 50)
 거래                   | [POST /v1/order/orders/batchCancelOpenOrders](#v1_order_orders_batchCancelOpenOrders)           | POST  | Y              | Y                       | 각 주문 조건 별 대량 주문 철회(up to 100)
-사용자 주문 정보       | [GET /v1/order/orders/{order-id}](#v1_order_orders_order-id)                                    | GET   | Y              | Y                       | order-id로 주문 상세정보 조회
+사용자 주문 정보       | [GET /v1/order/orders/{order-id}](#v1_order_orders_orderid)                                    | GET   | Y              | Y                       | order-id로 주문 상세정보 조회
 사용자 주문 정보       | [GET /v1/order/orders/{order-id}/matchresults](#v1_order_orders_orderid_matchresults)           | GET   | Y              | Y                       | order-id로 주문 체결 상세정보 조회
 사용자 주문 정보       | [GET /v1/order/orders](#v1_order_orders)                                                        | GET   | Y              | Y                       | 현재 사용자 위탁 주문 또는 위탁 내역 주문 조회 (up to 100)
 사용자 주문 정보       | [GET /v1/order/matchresults](#v1_order_matchresults)                                            | GET   | Y              | Y                       | 현재 사용자 체결 주문, 체결 내역 조회
