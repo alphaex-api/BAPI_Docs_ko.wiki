@@ -2,8 +2,7 @@
 
 ### 1. 접속 주소
 
-- Huoi Pro시세 요청 주소: wss://api.huobi.pro/ws
-- HADAX 시세 요청 주소: wss://api.hadax.com/ws
+- Huobi Korea 시세 요청 주소: wss://api-cloud.huobi.co.kr/ws
 
 ### 2. 데이터 압축
 
