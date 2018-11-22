@@ -2,13 +2,10 @@
 
 1. 접속주소
 
-* Huobi Global (Huobi Pro) 웹 사이트: 
-  - 시세 : [https://api.huobi.pro/market](https://api.huobi.pro/market)
-  - 거래 : [https://api.huobi.pro/v1](https://api.huobi.pro/v1)
-
-* HADAX 웹 사이트: 
-  - 시세 : [https://api.hadax.com/market](https://api.hadax.com/market) 
-  - 거래 : [https://api.hadax.com/v1](https://api.hadax.com/v1)
+* Huobi Korea 웹 사이트: 
+  - 시세 : [https://api-cloud.huobi.co.kr/market](https://api-cloud.huobi.co.kr/market)
+  - 거래 : [https://api-cloud.huobi.co.kr/v1](https://api-cloud.huobi.co.kr/v1)
+  - 거래 : [https://api-cloud.huobi.co.kr/v2](https://api-cloud.huobi.co.kr/v2)
 
 2. Content-Type은 두가지로 분류됩니다. POST 요청 Head 정보의 Content-Type은 반드시 Application/json로 설정해야 하며, 
 GET 요청 Head 정보의 Content-Type은 반드시 Application/x-www-form-urlencoded로 설정해야 합니다. 
@@ -26,4 +23,4 @@ GET 요청 Head 정보의 Content-Type은 반드시 Application/x-www-form-urlen
 
 8. 자산 상세 정보의 조회 순서가 ‘현재 사용자의 모든 계정 조회’에서 ‘지정 계정의 잔액 조회’로 변경되었습니다.
 
-9. Huobi Global (Huobi Pro) 웹 사이트에서 거래되고 있는 모든 거래 페어를 지원합니다.
+9. 후오비 웹사이트에서 거래되고 있는 모든 거래 페어를 지원합니다.
