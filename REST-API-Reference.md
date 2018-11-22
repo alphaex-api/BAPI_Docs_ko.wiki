@@ -15,11 +15,11 @@ Symbol 규칙: 기축 코인+가격 표시 코인. 예를 들어 BTC/USDT의 경
 시장 시세              | [GET /market/trade](#market_trade)                                                              | GET   | N              | Y                       | 각symbol의 최신 체결 내역
 시장 시세              | [GET /market/history/trade](#market_history_trade)                                              | GET   | N              | Y                       | 각 symbol의 대량 체결 내역
 시장 시세              | [GET /market/detail](#market_detail)                                                            | GET   | N              | Y                       | 24시간 거래 시세 취합 스크롤(각symbol)
-거래 상품 정보         | [GET /v1/common/symbols](#v1_common_symbols)                                                    | GET   | N              | Y                       | 거래 상품의 가격 계산 코인과 호가 precision
-거래 상품 정보         | [GET /v1/common/currencys](#v1_common_currencys)                                                | GET   | N              | Y                       | 거래 코인 리스트
+거래 상품 정보         | [GET /v2/beta/common/symbols](#v2_beta_common_symbols)                                                    | GET   | N              | Y                       | 거래 상품의 가격 계산 코인과 호가 precision
+거래 상품 정보         | [GET /v2/beta/common/currencies](#v2_beta_common_currencies)                                                | GET   | N              | Y                       | 거래 코인 리스트
 시스템 정보            | [GET /v1/common/timestamp](#v1_common_timestamp)                                                | GET   | N              | Y                       | 현재 시스템 시간 조회
 계정 정보              | [GET /v1/account/accounts](#v1_account_accounts)                                                | GET   | Y              | Y                       | 사용자의 모든 계정 상태 조회
-계정 정보              | [GET /v1/account/accounts/{account-id}/balance](#v1_account_accounts_accountid_balance)         | GET   | Y              | Y                       | 지정 계정의 잔액 조회
+계정 정보              | [GET /v2/account/accounts/{account_id}/balance](#v2_account_accounts_account_id_balance)         | GET   | Y              | Y                       | 지정 계정의 잔액 조회
 거래                   | [POST /v1/order/orders/place](#v1_order_orders_place)                                           | POST  | Y              | Y                       | 주문           
 거래                   | [POST /v1/order/orders/{order-id}/submitcancel](#v1_order_orders_orderid_submitcancel)         | POST  | Y              | Y                       | 각 Order-id로 주문 1개 철회
 거래                   | [POST /v1/order/orders/batchcancel](#v1_order_orders_batchcancel)                               | POST  | Y              | Y                       | 각order-id로 대량 주문 철회(up to 50)
@@ -54,7 +54,7 @@ ETF스왑 인/아웃        | [GET /etf/swap/config](#etf_swap_config)          
 
 예: 
 <pre><code>
-https://api.huobipro.com/market/history/kline?period=1day&size=200&symbol=btcusdt&AccessKeyId=fff-xxx-ssss-kkk
+https://api-cloud.huobi.co.kr/market/history/kline?period=1day&size=200&symbol=btcusdt&AccessKeyId=fff-xxx-ssss-kkk
 </code></pre>
 
 
@@ -550,11 +550,8 @@ Response 예시:
 
 # 퍼블릭 API
 
-<a id="v1_common_symbols"> GET /v1/common/symbols Pro에서 지원하는 모든 거래 페어 및 precision 조회 </a>
+<a id="v1_common_symbols"> GET /v2/beta/common/symbols 지원하는 모든 거래 페어 및 precision 조회 </a>
 ------------------------------------------------------------------------
-
-<a id="v1_hadax_common_symbols"> GET /v1/hadax/common/symbols HADAX에서 지원하는 모든 거래 페어 및 precision 조회 </a>
---------------------------------------------------------------------------------
 
 요청 Parameter: (무)
 
@@ -571,7 +568,7 @@ symbol-partition  | true       | string  | 거래 zone                          
 Response 예시:
 
 <pre><code>
-/* GET /v1/common/symbols */
+/* GET /v2/beta/common/symbols  */
 {
   "status": "ok",
   "data": [
@@ -589,10 +586,8 @@ Response 예시:
 }
 </code></pre>
 
-<a id="v1_common_currencys"> GET /v1/common/currencys Pro에서 지원하는 모든 코인 조회 </a>
+<a id="v2_beta_common_currencies"> GET /v2/beta/common/currencies 지원하는 모든 코인 조회 </a>
 ----------------------------------------------------------
-<a id="v1_hadax_common_currencys"> GET /v1/hadax/common/currencys HADAX에서 지원하는 모든 코인 조회 </a>
------------------------------------------------------------------
 
 요청 Parameter:
 
@@ -603,7 +598,7 @@ currency list
 
 Response 예시:
 <pre><code>
-/* GET /v1/common/currencys */
+/* GET /v2/beta/common/currencies */
 {
   "status": "ok",
   "data": [
@@ -636,7 +631,7 @@ Response 예시:
 사용자 자산 API
 ================
 
-<a id="v1_account_accounts"> GET /v1/account/accounts 현재 사용자의 모든 계정(즉, account-id) 조회, Pro 및 HADAX account-id 통용 </a>
+<a id="v1_account_accounts"> GET /v1/account/accounts 현재 사용자의 모든 계정(즉, account-id) 조회 </a>
 ----------------------------------------------------------------------------------------------------
 
 요청 Parameter:
@@ -667,10 +662,8 @@ Response 예시:
 }
 </code></pre>
 
-<a id="v1_account_accounts_accountid_balance"> GET /v1/account/accounts/{account-id}/balance Pro 지정 계정 잔액 조회 </a>
+<a id="v2_account_accounts_account_id_balance"> GET /v2/account/accounts/{account_id}/balance  지정 계정 잔액 조회 </a>
 ----------------------------------------------------------------------
-<a id="v1_hadax_account_accounts_accountid_balance"> GET /v1/hadax/account/accounts/{account-id}/balance HADAX 지정 계정 잔액 조회 </a>
------------------------------------------------------------------------------
 
 요청 Parameter
 
@@ -701,7 +694,7 @@ type              | true       | string  | 유형                               
 
 Response 예시:
 <pre><code>
-/* GET /v1/account/accounts/'account-id'/balance */
+/* GET /v2/account/accounts/'account-id'/balance */
 {
   "status": "ok",
   "data": {
@@ -749,10 +742,8 @@ Response 예시:
 거래API
 =======
 
-<a id="v1_order_orders_place"> POST /v1/order/orders/place Pro에서 주문하기 </a>
+<a id="v1_order_orders_place"> POST /v1/order/orders/place 주문하기 </a>
 ---------------------------------------------
-<a id="v1_hadax_order_orders_place"> POST /v1/hadax/order/orders/place HADAX에서 주문하기 </a>
-----------------------------------------------------
 
 요청 Parameter :
 
