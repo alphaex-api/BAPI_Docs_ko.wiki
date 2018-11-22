@@ -1,7 +1,7 @@
 # HOME
 
 현재 apikey 신청과 수정관련 작업은 “계정-API관리” 페이지에서 작업해 주시기 바랍니다.
-후오비 Pro와 HADAX에서 거래중인 모든 거래 페어를 지원합니다.
+Huobi Korea에서 거래중인 모든 거래 페어를 지원합니다.
 
 자주 묻는 질문은 [FAQ](https://github.com/alphaex-api/BAPI_Docs_ko/wiki/FAQ)를 참고해 주시기 바랍니다.
 
@@ -14,7 +14,7 @@
 
 WebSocket시세API
 ----------------
-후오비 Pro와 HADAX에 적용됩니다.
+Huobi Korea에 적용됩니다.
 * [WebSocket API 소개](https://github.com/alphaex-api/BAPI_Docs_ko/wiki/WebSocket-API-%EC%86%8C%EA%B0%9C)
 * [WebSocket API 요청 및 구독](https://github.com/alphaex-api/BAPI_Docs_ko/wiki/WebSocket-API-%EC%9A%94%EC%B2%AD-%EB%B0%8F-%EA%B5%AC%EB%8F%85)
 * [WebSocket API Reference](https://github.com/alphaex-api/BAPI_Docs_ko/wiki/WebSocket-API-Reference)
@@ -28,7 +28,7 @@ WebSocket시세API
 
 REST시세, 거래API
 -----------------
-후오비 Pro와 HADAX에 적용됩니다.
+Huobi Korea에 적용됩니다.
 
 * [REST API 소개](https://github.com/alphaex-api/BAPI_Docs_ko/wiki/REST-API-%EC%86%8C%EA%B0%9C)
 * [REST API 서명인증](https://github.com/alphaex-api/BAPI_Docs_ko/wiki/REST-API-%EC%84%9C%EB%AA%85%EC%9D%B8%EC%A6%9D) 중요| 자세히 읽어주세요
@@ -66,5 +66,5 @@ REST시세, 거래API
 | GET    | [/v1/order/matchresults](https://github.com/alphaex-api/BAPI_Docs_ko/wiki/REST-API-Reference#v1_order_matchresults)                           | 체결 조회                         |
 | GET    | [/v1/order/orders/{order-id}/matchresults](https://github.com/alphaex-api/BAPI_Docs_ko/wiki/REST-API-Reference#v1_order_orders_order-id_matchresults)         | 어떤 주문의 체결 상세 내역 조회   |
 | GET    | [/v1/account/accounts](https://github.com/alphaex-api/BAPI_Docs_ko/wiki/REST-API-Reference#v1_account_accounts)                             | 현재 사용자의 모든 계정 조회      |
-| GET    | [/v1/account/accounts/{account-id}/balance](https://github.com/alphaex-api/BAPI_Docs_ko/wiki/REST-API-Reference#v1_account_accounts_account-id_balance)        | 지정 계정의 잔액 조회             |
+| GET    | [/v2/account/accounts/{account_id}/balance](https://github.com/alphaex-api/BAPI_Docs_ko/wiki/REST-API-Reference#v2_account_accounts_account_id_balance)        | 지정 계정의 잔액 조회             |
 
