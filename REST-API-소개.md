@@ -7,6 +7,8 @@ Huobi는 사용자를 위해 완전히 새로운 API를 제공하며, Huobi Kore
 -------------------------------------------------------------------|---------------------------|-----------|-------------  
 [https://api-cloud.huobi.co.kr/market](https://api-cloud.huobi.co.kr/market)       | Huobi Korea   |  시세     | Huobi Korea에서 거래되고 있는 모든 거래 페어 
 [https://api-cloud.huobi.co.kr/v1](https://api-cloud.huobi.co.kr/v1)               | Huobi Korea   |  거래     | 위와 동일
+[https://api-cloud.huobi.co.kr/v2](https://api-cloud.huobi.co.kr/v2)               | Huobi Korea   |  거래     | 위와 동일
+
 
 API를 통해 다음과 같은 기능을 활용할 수 있습니다.
 
