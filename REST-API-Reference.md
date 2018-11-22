@@ -550,7 +550,7 @@ Response 예시:
 
 # 퍼블릭 API
 
-<a id="v1_common_symbols"> GET /v2/beta/common/symbols 지원하는 모든 거래 페어 및 precision 조회 </a>
+<a id="v2_beta_common_symbols"> GET /v2/beta/common/symbols 지원하는 모든 거래 페어 및 precision 조회 </a>
 ------------------------------------------------------------------------
 
 요청 Parameter: (무)
