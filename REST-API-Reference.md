@@ -215,7 +215,7 @@ Response 요청 예시:
 </code></pre>
 
 
-<a id="#market_tickers">GET /market/tickers</a>
+<a id="market_tickers">GET /market/tickers</a>
 --------------------
 
 <pre><code>
