@@ -16,7 +16,7 @@ Symbol 규칙: 기축 코인+가격 표시 코인. 예를 들어 BTC/USDT의 경
 시장 시세              | [GET /market/history/trade](#market_history_trade)                                              | GET   | N              | Y                       | 각 symbol의 대량 체결 내역
 시장 시세              | [GET /market/detail](#market_detail)                                                            | GET   | N              | Y                       | 24시간 거래 시세 취합 스크롤(각symbol)
 거래 상품 정보         | [GET /v1/common/symbols](#v2_beta_common_symbols)                                                    | GET   | N              | Y                       | 거래 상품의 가격 계산 코인과 precision
-거래 상품 정보         | [GET /v2/beta/common/currencies](#v2_beta_common_currencies)                                                | GET   | N              | Y                       | 거래 코인 리스트
+거래 상품 정보         | [GET /v1/common/currencys](#v2_beta_common_currencies)                                                | GET   | N              | Y                       | 거래 코인 리스트
 시스템 정보            | [GET /v1/common/timestamp](#v1_common_timestamp)                                                | GET   | N              | Y                       | 현재 시스템 시간 조회
 계정 정보              | [GET /v1/account/accounts](#v1_account_accounts)                                                | GET   | Y              | Y                       | 사용자의 모든 계정 상태 조회
 계정 정보              | [GET /v1/account/accounts/{account_id}/balance](#v2_account_accounts_account_id_balance)         | GET   | Y              | Y                       | 지정 계정의 잔액 조회
@@ -610,7 +610,7 @@ Response 예시:
 }
 </code></pre>
 
-<a id="v2_beta_common_currencies"> GET /v2/beta/common/currencies 지원하는 모든 코인 조회 </a>
+<a id="v2_beta_common_currencies"> GET /v1/common/currencys 지원하는 모든 코인 조회 </a>
 ----------------------------------------------------------
 
 요청 Parameter:
@@ -622,7 +622,7 @@ currency list
 
 Response 예시:
 <pre><code>
-/* GET /v2/beta/common/currencies */
+/* GET /v1/common/currencys */
 {
   "status": "ok",
   "data": [
