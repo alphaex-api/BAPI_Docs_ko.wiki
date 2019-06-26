@@ -19,7 +19,7 @@ Symbol 규칙: 기축 코인+가격 표시 코인. 예를 들어 BTC/USDT의 경
 거래 상품 정보         | [GET /v1/common/currencys](#v2_beta_common_currencies)                                                | GET   | N              | Y                       | 거래 코인 리스트
 시스템 정보            | [GET /v1/common/timestamp](#v1_common_timestamp)                                                | GET   | N              | Y                       | 현재 시스템 시간 조회
 계정 정보              | [GET /v1/account/accounts](#v1_account_accounts)                                                | GET   | Y              | Y                       | 사용자의 모든 계정 상태 조회
-계정 정보              | [GET /v1/account/accounts/{account_id}/balance](#v2_account_accounts_account_id_balance)         | GET   | Y              | Y                       | 지정 계정의 잔액 조회
+계정 정보              | [GET /v1/account/accounts/{account-id}/balance](#v2_account_accounts_account_id_balance)         | GET   | Y              | Y                       | 지정 계정의 잔액 조회
 거래                   | [POST /v1/order/orders/place](#v1_order_orders_place)                                           | POST  | Y              | Y                       | 주문           
 거래                   | [POST /v1/order/orders/{order-id}/submitcancel](#v1_order_orders_orderid_submitcancel)         | POST  | Y              | Y                       | 각 Order-id로 주문 1개 철회
 거래                   | [POST /v1/order/orders/batchcancel](#v1_order_orders_batchcancel)                               | POST  | Y              | Y                       | 각order-id로 대량 주문 철회(up to 50)
@@ -686,7 +686,7 @@ Response 예시:
 }
 </code></pre>
 
-<a id="v2_account_accounts_account_id_balance"> GET /v2/account/accounts/{account_id}/balance  지정 계정 잔액 조회 </a>
+<a id="v2_account_accounts_account_id_balance"> GET /v1/account/accounts/{account-id}/balance  지정 계정 잔액 조회 </a>
 ----------------------------------------------------------------------
 
 요청 Parameter
@@ -718,7 +718,7 @@ type              | true       | string  | 유형                               
 
 Response 예시:
 <pre><code>
-/* GET /v2/account/accounts/'account-id'/balance */
+/* GET /v1/account/accounts/'account-id'/balance */
 {
   "status": "ok",
   "data": {
