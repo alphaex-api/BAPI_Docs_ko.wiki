@@ -15,11 +15,11 @@ Symbol 규칙: 기축 코인+가격 표시 코인. 예를 들어 BTC/USDT의 경
 시장 시세              | [GET /market/trade](#market_trade)                                                              | GET   | N              | Y                       | 각symbol의 최신 체결 내역
 시장 시세              | [GET /market/history/trade](#market_history_trade)                                              | GET   | N              | Y                       | 각 symbol의 대량 체결 내역
 시장 시세              | [GET /market/detail](#market_detail)                                                            | GET   | N              | Y                       | 24시간 거래 시세 취합 스크롤(각symbol)
-거래 상품 정보         | [GET /v2/beta/common/symbols](#v2_beta_common_symbols)                                                    | GET   | N              | Y                       | 거래 상품의 가격 계산 코인과 호가 precision
+거래 상품 정보         | [GET /v1/common/symbols](#v2_beta_common_symbols)                                                    | GET   | N              | Y                       | 거래 상품의 가격 계산 코인과 precision
 거래 상품 정보         | [GET /v2/beta/common/currencies](#v2_beta_common_currencies)                                                | GET   | N              | Y                       | 거래 코인 리스트
 시스템 정보            | [GET /v1/common/timestamp](#v1_common_timestamp)                                                | GET   | N              | Y                       | 현재 시스템 시간 조회
 계정 정보              | [GET /v1/account/accounts](#v1_account_accounts)                                                | GET   | Y              | Y                       | 사용자의 모든 계정 상태 조회
-계정 정보              | [GET /v2/account/accounts/{account_id}/balance](#v2_account_accounts_account_id_balance)         | GET   | Y              | Y                       | 지정 계정의 잔액 조회
+계정 정보              | [GET /v1/account/accounts/{account_id}/balance](#v2_account_accounts_account_id_balance)         | GET   | Y              | Y                       | 지정 계정의 잔액 조회
 거래                   | [POST /v1/order/orders/place](#v1_order_orders_place)                                           | POST  | Y              | Y                       | 주문           
 거래                   | [POST /v1/order/orders/{order-id}/submitcancel](#v1_order_orders_orderid_submitcancel)         | POST  | Y              | Y                       | 각 Order-id로 주문 1개 철회
 거래                   | [POST /v1/order/orders/batchcancel](#v1_order_orders_batchcancel)                               | POST  | Y              | Y                       | 각order-id로 대량 주문 철회(up to 50)
@@ -550,7 +550,7 @@ Response 예시:
 
 # 퍼블릭 API
 
-<a id="v2_beta_common_symbols"> GET /v2/beta/common/symbols 지원하는 모든 거래 페어 및 precision 조회 </a>
+<a id="v2_beta_common_symbols"> GET /v1/common/symbols 지원하는 모든 거래 페어 및 precision 조회 </a>
 ------------------------------------------------------------------------
 
 요청 Parameter: (무)
@@ -564,23 +564,47 @@ quote-currency    | true       | string  | 가격 계산 코인                 
 price-precision   | true       | string  | 가격 precision 자릿수(0은 각 자릿수를 의미함)                | 
 amount-precision  | true       | string  | 수량 precision 자릿수 (0은 자릿수를 의미하며, 거래 한도가 아님을 주의해 주세요)    |
 symbol-partition  | true       | string  | 거래 zone                                                   | Main zone, innovation zone, bifurcation zone
+symbol | true       | string | |
+state | true       | string | 심볼의 상태 | online, offline, suspend
+value-precision | true       | integer | 가격 계산 코인 자릿수 (값 = 가격 * 금액) |
+min-order-amt | true       | long | 최소 주문 양 |
+max-order-amt | true       | long | 최대 주문 양 |
+min-order-value | true       | long | 최소 주문 금액 |
+leverage-ratio | true       | int | the applicable leverage ratio |
 
 Response 예시:
 
 <pre><code>
-/* GET /v2/beta/common/symbols  */
+/* GET /v1/common/symbols  */
 {
   "status": "ok",
   "data": [
     {
-      "base-currency": "eth",
-      "quote-currency": "usdt",
-      "symbol": "ethusdt"
-    }
+      "base-currency":"etc",
+      "quote-currency":"usdt",
+      "price-precision":6,
+      "amount-precision":4,
+      "symbol-partition":"default",
+      "symbol":"etcusdt",
+      "state":"online",
+      "value-precision":8,
+      "min-order-amt":0.001,
+      "max-order-amt":10000,
+      "min-order-value":0.0001
+    },
     {
-      "base-currency": "etc",
-      "quote-currency": "usdt",
-      "symbol": "etcusdt"
+      "base-currency":"ltc",
+      "quote-currency":"usdt",
+      "price-precision":6,
+      "amount-precision":4,
+      "symbol-partition":"main",
+      "symbol":"ltcusdt",
+      "state":"online",
+      "value-precision":8,
+      "min-order-amt":0.001,
+      "max-order-amt":10000,
+      "min-order-value":100,
+      "leverage-ratio":4
     }
   ]
 }
