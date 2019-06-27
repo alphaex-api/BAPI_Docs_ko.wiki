@@ -66,5 +66,5 @@ Huobi Korea에 적용됩니다.
 | GET    | [/v1/order/matchresults](https://github.com/alphaex-api/BAPI_Docs_ko/wiki/REST-API-Reference#v1_order_matchresults)                           | 체결 조회                         |
 | GET    | [/v1/order/orders/{order-id}/matchresults](https://github.com/alphaex-api/BAPI_Docs_ko/wiki/REST-API-Reference#v1_order_orders_order-id_matchresults)         | 어떤 주문의 체결 상세 내역 조회   |
 | GET    | [/v1/account/accounts](https://github.com/alphaex-api/BAPI_Docs_ko/wiki/REST-API-Reference#v1_account_accounts)                             | 현재 사용자의 모든 계정 조회      |
-| GET    | [/v2/account/accounts/{account_id}/balance](https://github.com/alphaex-api/BAPI_Docs_ko/wiki/REST-API-Reference#v2_account_accounts_account_id_balance)        | 지정 계정의 잔액 조회             |
+| GET    | [/v1/account/accounts/{account_id}/balance](https://github.com/alphaex-api/BAPI_Docs_ko/wiki/REST-API-Reference#v2_account_accounts_account_id_balance)        | 지정 계정의 잔액 조회             |
 
