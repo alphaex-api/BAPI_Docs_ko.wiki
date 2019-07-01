@@ -1715,9 +1715,8 @@ Response 예시:
 </code></pre>
 
 
-<a id="etf_swap_in"> POST /etf/swap/in </a>
------------------
-<a id="etf_swap_out "> POST /etf/swap/out </a>
+
+<a id="etf_swap_in"> POST /etf/swap/in </a>, <a id="etf_swap_out "> POST /etf/swap/out </a>
 ------------------
 
 * 요청 Parameter
