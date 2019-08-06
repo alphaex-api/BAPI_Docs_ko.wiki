@@ -73,4 +73,4 @@ Welcome to the API-FAQ wiki!
 
 ### API Key 유효기간이 있나요?
 * IP 주소를 연동하지 않은 경우 API Key의 유효기간은 90일입니다.
-* 유효기간 만료 전에 새로운 메일과 SMS로 API Key 발급 안내 메시지가 전송됩니다.
+* 유효기간 만료일 전에 메일과 SMS로 새로운 API Key 발급 안내 메시지가 전송됩니다.
